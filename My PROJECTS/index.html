@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobir Kumar | Frontend Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand logo" href="#hero">Sobir<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2">
+            <a class="btn btn-hire" href="#contact">Hire Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-text">FRONTEND</div>
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-7">
+          <p class="hero-greeting" data-aos="fade-up" data-aos-delay="100">Hello, I'm</p>
+          <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">Sobir Kumar</h1>
+          <div class="hero-role" data-aos="fade-up" data-aos-delay="300">
+            <span>I build </span><span id="typed-text"></span><span class="typed-cursor">|</span>
+          </div>
+          <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+            Crafting pixel-perfect, performant web experiences that users love and businesses trust.
+          </p>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+            <a href="#projects" class="btn btn-primary-custom me-3">View My Work</a>
+            <a href="#contact" class="btn btn-outline-custom">Let's Talk</a>
+          </div>
+          <div class="hero-socials" data-aos="fade-up" data-aos-delay="600">
+            <a href="https://github.com" target="_blank" class="social-link"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/sobir-kumar-64a36b366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-link"><i class="bi bi-linkedin"></i></a>
+          
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-flex justify-content-end" data-aos="fade-left" data-aos-delay="300">
+          <div class="hero-avatar-wrap">
+            <div class="hero-avatar">
+              <div class="avatar-initials">SK</div>
+            </div>
+            <div class="hero-badge badge-1"><i class="bi bi-star-fill"></i> 10+ Projects</div>
+            <div class="hero-badge badge-2"><i class="bi bi-trophy-fill"></i> 1 yr Exp</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-img-wrap">
+            <div class="about-img-box">
+              <div class="about-img-initials">SK</div>
+            </div>
+            <div class="about-exp-card">
+              <span class="exp-num">1+</span>
+              <span class="exp-label">Years of Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Passionate about crafting <em>digital experiences</em></h2>
+          <p class="about-text">
+            I'm a frontend developer based in New Delhi, India, with a deep love for building clean, fast, and accessible web interfaces. I turn complex problems into elegant, user-friendly solutions.
+          </p>
+          <p class="about-text">
+            When I'm not pushing pixels, I contribute to open-source projects, write technical blogs, and explore the latest in web performance and design systems.
+          </p>
+          <div class="about-stats row g-3 mt-2">
+            <div class="col-4">
+              <div class="stat-card">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+            </div>
+            <div class="col-4">
+              
+            </div>
+            <div class="col-4">
+              <div class="stat-card">
+                <span class="stat-num">5★</span>
+                <span class="stat-label">Rating</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary-custom mt-4">Download CV <i class="bi bi-download ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-pad skills-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">What I Know</p>
+        <h2 class="section-title">My Tech Stack</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="skill-category">
+            <h5 class="skill-cat-title">Frontend</h5>
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML5 / CSS3</span><span>95%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript (ES6+)</span><span>88%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Bootstrap 5</span><span>92%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="92"></div></div>
+            </div>
+          
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+          <div class="skill-category">
+            <h5 class="skill-cat-title">Tools & Others</h5>
+            <div class="skill-item">
+              <div class="skill-info"><span>Git & GitHub</span><span>90%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Figma / UI Design</span><span>75%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Tailwind</span><span>82%</span></div>
+              <div class="progress skill-progress"><div class="progress-bar" data-width="82"></div></div>
+            </div>
+         
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Pill Badges -->
+      <div class="tech-pills text-center mt-5" data-aos="fade-up" data-aos-delay="200">
+        <span class="tech-pill">HTML5</span>
+        <span class="tech-pill">CSS3</span>
+        <span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">Bootstrap</span>
+  
+        <span class="tech-pill">Git</span>
+        <span class="tech-pill">Figma</span>
+     
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">My Work</p>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card">
+            <div class="project-img" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+              <div class="project-number">01</div>
+              <i class="bi bi-shop project-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span>
+              </div>
+              <h5 class="project-title">E-Commerce Store</h5>
+              <p class="project-desc">A fully responsive online store with cart functionality, product filters, and smooth checkout flow.</p>
+              <div class="project-links">
+                <a href="#" class="plink"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="#" class="plink"><i class="bi bi-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card featured-card">
+            <div class="featured-ribbon">Featured</div>
+            <div class="project-img" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+              <div class="project-number">02</div>
+              <i class="bi bi-kanban project-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">HTML</span><span class="ptag">Bootstrap</span><span class="ptag">CSS</span>
+              </div>
+              <h5 class="project-title">Task Manager App</h5>
+              <p class="project-desc">A Kanban-style task manager with drag-and-drop, priority tags, and local storage persistence.</p>
+              <div class="project-links">
+                <a href="#" class="plink"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="#" class="plink"><i class="bi bi-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-card">
+            <div class="project-img" style="background: linear-gradient(135deg, #134e5e, #71b280);">
+              <div class="project-number">03</div>
+              <i class="bi bi-cloud-sun project-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">JS</span><span class="ptag">CSS</span><span class="ptag">Bootstrap</span>
+              </div>
+              <h5 class="project-title">Weather Dashboard</h5>
+              <p class="project-desc">Real-time weather app using OpenWeather API with 7-day forecasts and city search functionality.</p>
+              <div class="project-links">
+                <a href="#" class="plink"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                <a href="#" class="plink"><i class="bi bi-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+       
+    
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad contact-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="contact-subtitle">Have a project in mind? I'd love to hear from you.</p>
+      </div>
+      <div class="row g-5 justify-content-center">
+        <div class="col-lg-4" data-aos="fade-right">
+          <div class="contact-info-wrap">
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div>
+                <p class="ci-label">Email</p>
+                <p class="ci-value">@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <p class="ci-label">Location</p>
+                <p class="ci-value">Rewari,Haryana, India</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <p class="ci-label">Phone</p>
+                <p class="ci-value">+91 7082837237</p>
+              </div>
+            </div>
+            <div class="contact-socials mt-4">
+              <a href="https://github.com" target="_blank" class="social-link-lg"><i class="bi bi-github"></i></a>
+              <a href="https://www.linkedin.com/in/sobir-kumar-64a36b366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-link-lg"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <input type="text" id="name" class="form-input" placeholder=" " required/>
+                  <label class="form-label-float" for="name">Your Name</label>
+                  <div class="error-msg" id="nameError">Please enter your name.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <input type="email" id="email" class="form-input" placeholder=" " required/>
+                  <label class="form-label-float" for="email">Email Address</label>
+                  <div class="error-msg" id="emailError">Please enter a valid email.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <input type="text" id="subject" class="form-input" placeholder=" " required/>
+                  <label class="form-label-float" for="subject">Subject</label>
+                  <div class="error-msg" id="subjectError">Please enter a subject.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <textarea id="message" class="form-input form-textarea" placeholder=" " rows="5" required></textarea>
+                  <label class="form-label-float" for="message">Your Message</label>
+                  <div class="error-msg" id="messageError">Please enter your message.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-custom w-100" id="submitBtn">
+                  <span id="btnText">Send Message <i class="bi bi-send ms-2"></i></span>
+                  <span id="btnLoader" class="d-none">Sending...</span>
+                </button>
+              </div>
+              <div class="col-12">
+                <div id="successMsg" class="success-msg d-none">
+                  <i class="bi bi-check-circle-fill me-2"></i> Message sent! I'll get back to you soon.
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+          <span class="footer-logo">Sobir<span>.</span></span>
+        </div>
+        <div class="col-md-4 text-center mb-3 mb-md-0">
+          <p class="footer-copy">© 2025 Sobir Kumar. All rights reserved.</p>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <a href="https://github.com" target="_blank" class="footer-social"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/sobir-kumar-64a36b366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="footer-social"><i class="bi bi-linkedin"></i></a>
+        
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" title="Back to Top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
